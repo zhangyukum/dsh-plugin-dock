@@ -1,6 +1,6 @@
 - insert:
     - id: plugin-dock
-      name: dsh-plugin-dock
+      name: '@zhangyukum/dsh-plugin-dock'
       config:
         dataDir: ''
         profileDir: ''

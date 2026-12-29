@@ -1,5 +1,5 @@
 {
-  "name": "dsh-plugin-dock",
+  "name": "@zhangyukum/dsh-plugin-dock",
   "version": "1.0.0",
   "description": "Right-side panel organizer dock for DeepSeek Harness (DSH): a compact section inside the session panel (below Environment, same width, aligned) that merges frequently used plugin shortcuts, the opening-brief yellow chips and the per-conversation task list; search to add plugins, manage (edit trigger prompt / reorder / remove), right-click menu; click a shortcut to send that plugin's editable trigger prompt to the current conversation. 右侧面板整理框：在右侧会话面板「环境」下方新增同宽对齐的整理框分区，把常用插件快捷方式、开篇必读黄色小框和本对话任务栏整合在一起；常用插件紧凑标签行，支持搜索添加、管理（改触发语/排序/移除）与右键菜单；点击快捷方式向当前对话发送可编辑触发语。",
   "type": "module",

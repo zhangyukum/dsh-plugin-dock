@@ -19,9 +19,9 @@
 ## 安装
 
 ```bash
-dsh plugin --profile <你的profile> add dsh-plugin-dock
+dsh plugin --profile <你的profile> add @zhangyukum/dsh-plugin-dock
 ```
-或 DSH 插件页搜索 `dsh-plugin-dock`。
+或 DSH 插件页搜索 `@zhangyukum/dsh-plugin-dock`（npm 上 `dsh-plugin-dock` 已被他人占用，故用作用域名）。
 
 ## 数据
 
