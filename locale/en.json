@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Bottom Plugin Dock · Quick Plugin Shortcuts",
+    "description": "A compact organizer bar above the composer for frequently used plugin shortcuts: shows up to 3, expand more with the right-side arrow; add via in-bar right-click menu, the 🔍 magnifier search, or the installed-plugins list (drag in / right-click). Clicking a shortcut sends that plugin's editable trigger prompt to the current conversation."
+  }
+}

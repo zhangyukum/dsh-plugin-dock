@@ -1,0 +1,6 @@
+- insert:
+    - id: plugin-dock
+      name: dsh-plugin-dock
+      config:
+        dataDir: ''
+        profileDir: ''
