@@ -1,6 +1,6 @@
 // dsh-plugin-dock — 底部整理框 · 常用插件快捷入口（Client 端）
 window.__ModuleLoader__.load({
-  id: 'dsh-plugin-dock',
+  id: '@zhangyukum/dsh-plugin-dock',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -265,7 +265,7 @@ div:has(> div > div > .pd-root){flex-wrap:wrap !important;}
     return {
       inject: ['slots'],
       apply(ctx) {
-        try { window.__dshPluginDock = { version: '1.0.0' }; window.__dshPluginDockSide = true; window.dispatchEvent(new Event('dsh-plugin-dock-ready')) } catch (e) {}
+        try { window.__dshPluginDock = { version: '1.0.1' }; window.__dshPluginDockSide = true; window.dispatchEvent(new Event('dsh-plugin-dock-ready')) } catch (e) {}
         ctx.slots.inject('conversation.composer.dock', () => ctx.slots.register({
           name: 'conversation.composer.dock', id: 'plugin-dock', order: 19, label: '整理框',
         }, (props) => h(PluginDock, Object.assign({}, props, { _ctx: ctx, mode: (typeof window !== 'undefined' && window.__dshPluginDockSide) ? 'hidden' : 'dock' }))))

@@ -1,4 +1,4 @@
-// dsh-plugin-dock v1.0.0 冒烟测试
+// dsh-plugin-dock v1.0.1 冒烟测试
 import { apply } from './index.js'
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, existsSync, rmSync } from 'node:fs'
 import { join } from 'node:path'
